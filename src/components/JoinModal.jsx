@@ -7,7 +7,7 @@ const JoinModal = ({ isOpen, onClose }) => {
   const [countdown, setCountdown] = useState("");
 
   // ====================== CONFIG ======================
-  const isCancelled = false; // true = session cancelled (button unavailable), false = normal schedule
+  const isCancelled = true; // true = session cancelled (button unavailable), false = normal schedule
   const sessionDay = 3; // Wednesday (0=Sun,1=Mon,...)
   const sessionStartHour = 14; // 14 = 2 PM
   const sessionDurationHours = 2; // duration in hours
@@ -152,7 +152,7 @@ const JoinModal = ({ isOpen, onClose }) => {
                   {!canJoin && (
                     <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-3 px-4 py-3 w-72 max-w-[80vw] bg-gray-900 text-white text-xs text-center leading-relaxed whitespace-normal break-words rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none shadow-xl z-10">
                       {isCancelled
-                        ? "Please be informed that today’s TA Wednesday Clinic is postponed. The clinic will resume on Wednesday, 28 October 2026."
+                        ? "Please be informed that today’s TA Wednesday Clinic is postponed. The clinic will resume on Wednesday, 9 December 2026."
                         : "Currently closed. This will be available every Wednesday 2:00 PM - 4:00 PM"}
                       {/* Tooltip Arrow */}
                       <div className="absolute top-full left-1/2 transform -translate-x-1/2 border-4 border-transparent border-t-gray-900"></div>
